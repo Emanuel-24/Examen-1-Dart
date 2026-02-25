@@ -26,5 +26,25 @@ void mostrarMenu() {
 
     // Usamos switch-case para controlar las opciones del menú
 
+
+    switch (entrada) {
+      case '1':
+        agregarProducto(productos);
+        break;
+      case '2':
+        listarProductos(productos);
+        break;
+      case '3':
+        actualizarProducto(productos);
+        break;
+      case '4':
+        eliminarProducto(productos);
+        break;
+      case '5':
+        print('\n  👋 ¡Hasta luego! Programa finalizado.');
+        return; // Sale del ciclo while y termina la función
+      default:
+        print('  ⚠ Opción no válida. Por favor selecciona del 1 al 5.');
+    }
   }
 }
